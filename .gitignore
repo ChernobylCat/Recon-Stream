@@ -1,0 +1,13 @@
+# Auto-generated .gitignore for types: Rust
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock
+# (Cargo.lock is usually kept for apps, ignored for libs. Defaulting to keep, but removing /target is key)
+# Actually, for standard safety, we will NOT ignore Cargo.lock here by default as per Rust best practices for binaries, 
+# but we DEFINITELY ignore target/
+debug/
+release/
+.env
+.DS_Store
+thumbs.db
